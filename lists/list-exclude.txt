@@ -21,7 +21,6 @@ aeroflot.ru
 akamaihd.net
 akamaitechnologies.com
 akamaized.net
-17996cdn.com
 battleye.com
 escapefromtarkov.com
 escapefromtarkov.ru
@@ -35,9 +34,6 @@ api.steampowered.com
 apple.com
 apps.microsoft.com
 artstation.com
-bluearchive.com
-haoplay.com
-bluearchive.jp
 as.gryphline.com
 astrum-entertainment.ru
 auth.xboxlive.com
@@ -71,6 +67,9 @@ cdek.ru
 cdn-apple.com
 cdn1.unrealengine.com
 cdn2.unrealengine.com
+nexon.com
+bluearchive.com
+bluearchive.jp
 citilink.ru
 cloud.steampowered.com
 config.psynet.gg
@@ -172,7 +171,6 @@ music.yandex.ru
 mvideo.ru
 mzstatic.com
 nalog.ru
-nexon.com
 nexon.io
 nvidia.com
 orithegame.com
