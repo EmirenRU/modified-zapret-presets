@@ -1,15 +1,9 @@
-s.pximg.net
-accounts.pixiv.net
 pximg.net
 pixiv.net
 danbooru.donmai.us
-img.pixiv.net
 gelbooru.com
 pixivfe-docs.pages.dev
 yande.re
 yuki.sh
 4chan.org
-i.pximg.net
-pixivfe.thebunny.zone
 thebunny.zone
-i.yuki.sh

@@ -1,11 +1,4 @@
 x.com
 twitter.com
-pbs.twimg.com
 *.twimg.com
-abs-zero.twimg.com
-api.x.com
-abs.twimg.com
-video.twimg.com
 twimg.com
-api.twitter.com
-abs-0.twimg.com

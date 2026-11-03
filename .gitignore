@@ -1,1 +1,3 @@
-modifies-zapret-presets/*
+.github_key_id*
+lists/*.bak
+lists/*.new

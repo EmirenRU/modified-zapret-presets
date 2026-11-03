@@ -1,0 +1,11 @@
+# Hashes of bin/ as shipped. Check: cd bin && sha256sum -c SHA256SUMS
+# WinDivert64.sys and cygwin1.dll match bol-van/zapret-win-bundle (checked 2026-10-10).
+# winws.exe is v72.13; the bundle still has v72.12, so it was not compared.
+a14bff1df6234ea555d2e0c61b589f0707c0b12d6c9b7eeccda76012154996e8  winws.exe
+8da085332782708d8767bcace5327a6ec7283c17cfb85e40b03cd2323a90ddc2  WinDivert64.sys
+c1e060ee19444a259b2162f8af0f3fe8c4428a1c6f694dce20de194ac8d7d9a2  WinDivert.dll
+103104a52e5293ce418944725df19e2bf81ad9269b9a120d71d39028e821499b  cygwin1.dll
+e63fd8a077ee35d73d8ca94f804848107d2e29823087e8e4cca240eb6196cba7  ip2net.exe
+22b4dd9438c69fedebb1403362590bb8679b01a17c51b4dffa1ffcb2119a93ce  mdig.exe
+0d70d5348e7d454179310152f2170a23656c04110bf99cd74c98d50dfdb8dd1f  killall.exe
+36c62a9bd884d019114601b969c84d4da216bb58f8c2648ebcfd31266b8c1ee1  elevator.exe
