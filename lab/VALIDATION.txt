@@ -1,0 +1,4 @@
+Static validation passed: 31 unique profiles; 31 targets; all payload/list paths exist; option names present in supplied binary; default profile IDs exist; derivative exclusions and Discord TLS option checked; every original archive file preserved byte-for-byte.
+Not run: Windows PowerShell parser/execution, winws startup, driver interception, ISP or application tests.
+GFL2 update: 38 unique target URLs, seven new host matches, original eight quick targets retained; prior files unchanged outside the declared lab edits. Windows execution and in-game results remain untested.
+Client-log update validated: 40 unique URLs, nine GFL2 endpoints, both new hosts in host lists, all original uploaded files unchanged. No Windows/network runtime validation.

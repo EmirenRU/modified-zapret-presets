@@ -1,0 +1,9 @@
+gas.17996api.net
+gf2-dl.haoplay.com
+gf2-gate-intl.haoplay.com
+gf2-logserver-intl.haoplay.com
+gf2-zoneinfo-intl.haoplay.com
+gf2.haoplay.com
+ir-sdk.dun.163.com
+res.17996cdn.net
+sentry-oversea.sunborngame.com

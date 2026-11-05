@@ -76,14 +76,8 @@ workers.dev
 pages.dev
 trycloudflare.com
 warp.plus
-17996api.net
 aliyun.com
-.17996api.net
-17996cdn.com
 mods.one
-.17996cdn.com
-haoplay.com
-.haoplay.com
 163yun.com
 .163yun.com
 soundcloud.cloud

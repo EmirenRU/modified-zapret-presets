@@ -1,1 +1,3 @@
 domain.example.abc
+gf2-zoneinfo-intl.haoplay.com
+gas.17996api.net

@@ -1,0 +1,188 @@
+[
+  {
+    "id": "general-alt",
+    "args": "--dpi-desync=fake,fakedsplit --dpi-desync-repeats=6 --dpi-desync-fooling=ts --dpi-desync-fakedsplit-pattern=0x00 --dpi-desync-fake-tls=\"..\\bin\\stun.bin\" --dpi-desync-fake-tls=\"..\\bin\\tls_clienthello_www_google_com.bin\"",
+    "source": "general (ALT).bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "general-alt10",
+    "args": "--dpi-desync=fake --dpi-desync-repeats=6 --dpi-desync-fooling=ts --dpi-desync-fake-tls=\"..\\bin\\stun.bin\" --dpi-desync-fake-tls=\"..\\bin\\tls_clienthello_4pda_to.bin\"",
+    "source": "general (ALT10).bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "general-alt11",
+    "args": "--dpi-desync=fake,multisplit --dpi-desync-split-seqovl=664 --dpi-desync-split-pos=1 --dpi-desync-fooling=ts --dpi-desync-repeats=8 --dpi-desync-split-seqovl-pattern=\"..\\bin\\tls_clienthello_www_sferum_ru.bin\" --dpi-desync-fake-tls=\"..\\bin\\stun2.bin\" --dpi-desync-fake-tls=\"..\\bin\\tls_clienthello_www_sferum_ru.bin\"",
+    "source": "general (ALT11).bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "general-alt12",
+    "args": "--dpi-desync=fake,multisplit --dpi-desync-split-seqovl=664 --dpi-desync-split-pos=1 --dpi-desync-fooling=ts --dpi-desync-repeats=8 --dpi-desync-split-seqovl-pattern=\"..\\bin\\tls_clienthello_www_sferum_ru.bin\" --dpi-desync-fake-tls=\"..\\bin\\stun.bin\" --dpi-desync-fake-tls=\"..\\bin\\tls_clienthello_www_sferum_ru.bin\"",
+    "source": "general (ALT12).bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "general-alt13",
+    "args": "--dpi-desync=fake,hostfakesplit --dpi-desync-fooling=ts --dpi-desync-hostfakesplit-mod=host=mail.ru,altorder=1 --dpi-desync-repeats=5 --dpi-desync-fake-tls=\"..\\bin\\tls_clienthello_sochi_park.bin\" --dpi-desync-fake-tls=\"..\\bin\\stun2.bin\"",
+    "source": "general (ALT13).bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "general-alt2",
+    "args": "--dpi-desync=multisplit --dpi-desync-split-seqovl=652 --dpi-desync-split-pos=2 --dpi-desync-split-seqovl-pattern=\"..\\bin\\tls_clienthello_www_google_com.bin\"",
+    "source": "general (ALT2).bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "general-alt3",
+    "args": "--dpi-desync=fake,hostfakesplit --dpi-desync-fake-tls-mod=rnd,dupsid,sni=ya.ru --dpi-desync-hostfakesplit-mod=host=ya.ru,altorder=1 --dpi-desync-fooling=ts",
+    "source": "general (ALT3).bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "general-alt4",
+    "args": "--dpi-desync=fake,multisplit --dpi-desync-repeats=6 --dpi-desync-fooling=badseq --dpi-desync-badseq-increment=1000 --dpi-desync-fake-tls=\"..\\bin\\stun.bin\" --dpi-desync-fake-tls=\"..\\bin\\tls_clienthello_www_google_com.bin\"",
+    "source": "general (ALT4).bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "general-alt6",
+    "args": "--dpi-desync=multisplit --dpi-desync-split-seqovl=681 --dpi-desync-split-pos=1 --dpi-desync-split-seqovl-pattern=\"..\\bin\\tls_clienthello_www_google_com.bin\"",
+    "source": "general (ALT6).bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "general-alt7",
+    "args": "--dpi-desync=multisplit --dpi-desync-split-pos=2,sniext+1 --dpi-desync-split-seqovl=679 --dpi-desync-split-seqovl-pattern=\"..\\bin\\tls_clienthello_www_google_com.bin\"",
+    "source": "general (ALT7).bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "general-alt8",
+    "args": "--dpi-desync=fake --dpi-desync-fake-tls-mod=none --dpi-desync-repeats=6 --dpi-desync-fooling=badseq --dpi-desync-badseq-increment=2",
+    "source": "general (ALT8).bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "general-alt9",
+    "args": "--dpi-desync=hostfakesplit --dpi-desync-repeats=4 --dpi-desync-fooling=ts,md5sig --dpi-desync-hostfakesplit-mod=host=ozon.ru",
+    "source": "general (ALT9).bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "general-exp",
+    "args": "--dpi-desync=fake,multisplit --dpi-desync-split-seqovl=480 --dpi-desync-split-pos=1 --dpi-desync-fooling=ts --dpi-desync-repeats=4 --dpi-desync-split-seqovl-pattern=\"..\\bin\\stun2.bin\" --dpi-desync-fake-tls=\"..\\bin\\tls_clienthello_www_sferum_ru.bin\"",
+    "source": "general (EXP).bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "general-fake-tls-auto-alt",
+    "args": "--dpi-desync=fake,fakedsplit --dpi-desync-split-pos=1 --dpi-desync-fooling=badseq --dpi-desync-badseq-increment=2 --dpi-desync-repeats=8 --dpi-desync-fake-tls-mod=rnd,dupsid,sni=www.google.com",
+    "source": "general (FAKE TLS AUTO ALT).bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "general-fake-tls-auto-alt2",
+    "args": "--dpi-desync=fake,multisplit --dpi-desync-split-seqovl=681 --dpi-desync-split-pos=1 --dpi-desync-fooling=badseq --dpi-desync-badseq-increment=10000000 --dpi-desync-repeats=8 --dpi-desync-split-seqovl-pattern=\"..\\bin\\tls_clienthello_www_google_com.bin\" --dpi-desync-fake-tls-mod=rnd,dupsid,sni=www.google.com",
+    "source": "general (FAKE TLS AUTO ALT2).bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "general-fake-tls-auto-alt3",
+    "args": "--dpi-desync=fake,multisplit --dpi-desync-split-seqovl=681 --dpi-desync-split-pos=1 --dpi-desync-fooling=ts --dpi-desync-repeats=8 --dpi-desync-split-seqovl-pattern=\"..\\bin\\tls_clienthello_www_google_com.bin\" --dpi-desync-fake-tls-mod=rnd,dupsid,sni=www.google.com",
+    "source": "general (FAKE TLS AUTO ALT3).bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "general-fake-tls-auto",
+    "args": "--dpi-desync=fake,multidisorder --dpi-desync-split-pos=1,midsld --dpi-desync-repeats=11 --dpi-desync-fooling=badseq --dpi-desync-fake-tls=0x00000000 --dpi-desync-fake-tls=! --dpi-desync-fake-tls-mod=rnd,dupsid,sni=www.google.com",
+    "source": "general (FAKE TLS AUTO).bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "general-simple-fake-alt",
+    "args": "--dpi-desync=fake --dpi-desync-repeats=6 --dpi-desync-fooling=badseq --dpi-desync-badseq-increment=2 --dpi-desync-fake-tls=\"..\\bin\\stun2.bin\" --dpi-desync-fake-tls=\"..\\bin\\tls_clienthello_www_google_com.bin\"",
+    "source": "general (SIMPLE FAKE ALT).bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "general-simple-fake-alt2",
+    "args": "--dpi-desync=fake --dpi-desync-repeats=6 --dpi-desync-fooling=ts --dpi-desync-fake-tls=\"..\\bin\\stun2.bin\" --dpi-desync-fake-tls=\"..\\bin\\tls_clienthello_www_sferum_ru.bin\"",
+    "source": "general (SIMPLE FAKE ALT2).bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "general-simple-fake",
+    "args": "--dpi-desync=fake --dpi-desync-repeats=6 --dpi-desync-fooling=ts --dpi-desync-fake-tls=\"..\\bin\\tls_clienthello_www_google_com.bin\"",
+    "source": "general (SIMPLE FAKE).bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "general",
+    "args": "--dpi-desync=multisplit --dpi-desync-split-seqovl=568 --dpi-desync-split-pos=1 --dpi-desync-split-seqovl-pattern=\"..\\bin\\tls_clienthello_4pda_to.bin\"",
+    "source": "general.bat HTTPS strategy; HTTP fake omitted",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "single-4pda-md5sig",
+    "args": "--dpi-desync=fake --dpi-desync-fake-tls=\"..\\bin\\tls_clienthello_4pda_to.bin\" --dpi-desync-fake-tls-mod=none --dpi-desync-repeats=6 --dpi-desync-fooling=md5sig",
+    "source": "Controlled single TLS fake, no added payload or padencap",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "single-4pda-badseq",
+    "args": "--dpi-desync=fake --dpi-desync-fake-tls=\"..\\bin\\tls_clienthello_4pda_to.bin\" --dpi-desync-fake-tls-mod=none --dpi-desync-repeats=6 --dpi-desync-fooling=badseq",
+    "source": "Controlled single TLS fake, no added payload or padencap",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "single-4pda-ts",
+    "args": "--dpi-desync=fake --dpi-desync-fake-tls=\"..\\bin\\tls_clienthello_4pda_to.bin\" --dpi-desync-fake-tls-mod=none --dpi-desync-repeats=6 --dpi-desync-fooling=ts",
+    "source": "Controlled single TLS fake, no added payload or padencap",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "plain-split",
+    "args": "--dpi-desync=multisplit --dpi-desync-split-pos=1,midsld",
+    "source": "Control: splitting only",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "plain-disorder",
+    "args": "--dpi-desync=multidisorder --dpi-desync-split-pos=1,midsld",
+    "source": "Control: reordering only",
+    "kind": "HTTPS"
+  },
+  {
+    "id": "quic-google-2",
+    "args": "--dpi-desync=fake --dpi-desync-repeats=2 --dpi-desync-fake-quic=\"..\\bin\\quic_initial_www_google_com.bin\"",
+    "source": "Controlled QUIC repeat sweep",
+    "kind": "QUIC"
+  },
+  {
+    "id": "quic-google-6",
+    "args": "--dpi-desync=fake --dpi-desync-repeats=6 --dpi-desync-fake-quic=\"..\\bin\\quic_initial_www_google_com.bin\"",
+    "source": "Controlled QUIC repeat sweep",
+    "kind": "QUIC"
+  },
+  {
+    "id": "quic-google-11",
+    "args": "--dpi-desync=fake --dpi-desync-repeats=11 --dpi-desync-fake-quic=\"..\\bin\\quic_initial_www_google_com.bin\"",
+    "source": "Controlled QUIC repeat sweep",
+    "kind": "QUIC"
+  },
+  {
+    "id": "voice-original",
+    "args": "--dpi-desync=fake --dpi-desync-repeats=6 --dpi-desync-fake-discord=\"..\\bin\\quic_initial_www_google_com.bin\" --dpi-desync-fake-stun=\"..\\bin\\quic_initial_www_google_com.bin\"",
+    "source": "Your voice strategy",
+    "kind": "VOICE"
+  },
+  {
+    "id": "voice-active",
+    "args": "--dpi-desync=fake --dpi-desync-repeats=6 --dpi-desync-fake-discord=\"..\\bin\\ACTIVE_DISCORD_UDP.bin\" --dpi-desync-fake-stun=\"..\\bin\\ACTIVE_DISCORD_UDP.bin\"",
+    "source": "Supplied upstream voice strategy",
+    "kind": "VOICE"
+  }
+]

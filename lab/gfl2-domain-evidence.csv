@@ -1,0 +1,10 @@
+Host,Evidence,Interpretation
+ir-sdk.dun.163.com,User-observed,User supplied; exact role and necessity in this client not verified
+sentry-oversea.sunborngame.com,User-observed,"User supplied; name suggests error reporting, not proof it carries game requests"
+gf2-gate-intl.haoplay.com,Candidate,Historical first-hand community network report; current use/port unverified
+gf2-logserver-intl.haoplay.com,Candidate,Historical first-hand community network report; current use/port unverified
+gf2.haoplay.com,Control,Official HAOPLAY site; not an in-game API check
+gf2-dl.haoplay.com,Control,Linked by official PC download page; download already works for user
+res.17996cdn.net,Control,Assets referenced by official site; not proven game-content CDN
+gf2-zoneinfo-intl.haoplay.com,Client-log confirmed,Gate-list and resource-config URLs at log lines 411 and 431; not proof every request succeeded
+gas.17996api.net,Client-log confirmed,Product API; three logged responses contain code 0 and data arrays
