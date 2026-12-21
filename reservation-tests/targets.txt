@@ -1,0 +1,76 @@
+# targets.txt - endpoint list for zapret.ps1 tests
+#
+# Format:
+#   KeyName = "https://host..."   -> Runs paced HTTP/TLS checks (status recorded separately)
+#   KeyName = "PING:1.2.3.4"       -> Ping only
+#
+# Keys must be a single word (letters/digits/underscore), because the
+# script parses them as simple identifiers. You can add or remove lines.
+
+### Discord
+DiscordMain           = "https://discord.com"
+DiscordGateway        = "https://gateway.discord.gg"
+DiscordCDN            = "https://cdn.discordapp.com"
+DiscordUpdates        = "https://updates.discord.com"
+
+### YouTube
+YouTubeWeb            = "https://www.youtube.com"
+YouTubeShort          = "https://youtu.be"
+YouTubeImage          = "https://i.ytimg.com"
+YouTubeVideoRedirect  = "https://redirector.googlevideo.com"
+
+### Google
+GoogleMain            = "https://www.google.com"
+GoogleGstatic         = "https://www.gstatic.com"
+
+### Cloudflare
+CloudflareWeb         = "https://www.cloudflare.com"
+CloudflareCDN         = "https://cdnjs.cloudflare.com"
+
+### Public DNS (PING-only)
+CloudflareDNS1111     = "PING:1.1.1.1"
+CloudflareDNS1001     = "PING:1.0.0.1"
+GoogleDNS8888         = "PING:8.8.8.8"
+GoogleDNS8844         = "PING:8.8.4.4"
+
+### GFL2 HAOPLAY - HTTPS reachability, not gameplay verification
+# User-observed: User supplied; exact role and necessity in this client not verified
+GFL2_UserSDK = "https://ir-sdk.dun.163.com/"
+# User-observed: User supplied; name suggests error reporting, not proof it carries game requests
+GFL2_UserSentry = "https://sentry-oversea.sunborngame.com/"
+# Candidate: Historical first-hand community network report; current use/port unverified
+GFL2_CandidateGate = "https://gf2-gate-intl.haoplay.com/"
+# Candidate: Historical first-hand community network report; current use/port unverified
+GFL2_CandidateLog = "https://gf2-logserver-intl.haoplay.com/"
+# Control: Official HAOPLAY site; not an in-game API check
+GFL2_WebControl = "https://gf2.haoplay.com/en/"
+# Control: Linked by official PC download page; download already works for user
+GFL2_DownloadControl = "https://gf2-dl.haoplay.com/"
+# Control: Assets referenced by official site; not proven game-content CDN
+GFL2_AssetsControl = "https://res.17996cdn.net/"
+# Client-log confirmed: Gate-list and resource-config URLs at log lines 411 and 431; not proof every request succeeded
+GFL2_ZoneInfo = "https://gf2-zoneinfo-intl.haoplay.com/"
+# Client-log confirmed: Product API; three logged responses contain code 0 and data arrays
+GFL2_Products = "https://gas.17996api.net/api/products?appid=2088101&language=en"
+
+### AWS and additional Cloudflare endpoints
+AWSWebsite = "https://aws.amazon.com/"
+AWSConsole = "https://console.aws.amazon.com/"
+AWSSignIn = "https://signin.aws.amazon.com/"
+AWSStatic = "https://d1.awsstatic.com/"
+CloudflareApex = "https://cloudflare.com/"
+CloudflareDevelopers = "https://developers.cloudflare.com/"
+CloudflareDashboard = "https://dash.cloudflare.com/"
+CloudflareUserSite = "https://nginx.emiren.org/"
+
+### Pixiv and Twitter/X
+PixivMain = "https://pixiv.net"
+PixivIMG = "https://i.pximg.net"
+TwitterMain = "https://twitter.com"
+XMain = "https://x.com"
+Twimg = "https://abs.twimg.com"
+
+### Additional DNS diagnostic
+Quad9DNS9999 = "PING:9.9.9.9"
+
+DiscordGatewayAPI = "https://discord.com/api/v10/gateway"

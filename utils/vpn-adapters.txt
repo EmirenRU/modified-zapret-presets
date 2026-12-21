@@ -1,0 +1,3 @@
+# Optional exact adapter names, one per line. Empty selects physical adapters.
+# Wi-Fi
+# Ethernet
